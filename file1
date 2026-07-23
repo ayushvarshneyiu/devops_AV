@@ -12,3 +12,5 @@ set -x it prints in debug mode it will print in
 +x and then output it will print
 
 ps -ef os used to print the list of process 
+ 
+date | echo " today is "  ---> it will print only today is because it system default command it send the output to stdin so pipe will not be receive any output from before it.
