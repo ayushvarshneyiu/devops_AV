@@ -8,9 +8,17 @@ kernel has more major function
 handling system calls
 
 
-set -x it prints in debug mode it will print in 
+set -x it prints in debug mode it will print in ex
 +x and then output it will print
 
 ps -ef os used to print the list of process 
  
 date | echo " today is "  ---> it will print only today is because it system default command it send the output to stdin so pipe will not be receive any output from before it.
+set - e #exit the script when there is error
+set -o pipefail
+
+curl is used to retrive the info from internet
+wget is used to download the file.
+find is used to search the file in the entire filesystem.
+
+The `trap` command in Linux can be used to handle and respond to various signals, like Ctrl+C, in order to control script behavior and prevent unintended consequences
